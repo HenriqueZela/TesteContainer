@@ -1,0 +1,1 @@
+docker run -d -v .\data\:/var/lib/mysql -p3306:3306 --rm --name mysql-container mysql-image
